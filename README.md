@@ -38,3 +38,35 @@
    ```bash
    python books_parser/parser.py
    ```
+
+
+
+
+
+---
+
+# 🕷️ Python Web Scrapers Portfolio (EN)
+
+A collection of ready-to-use Python web scrapers for automated data extraction and exporting structured reports to **Excel (`.xlsx`)** and **CSV**.
+
+## 🛠 Tech Stack
+* **Python 3**
+* **Requests** — HTTP requests, custom headers, and session handling
+* **BeautifulSoup4** — HTML parsing and data extraction
+* **Pandas / OpenPyXL** — data cleaning and Excel report generation
+
+## 📂 Projects
+
+### 1. Bookstore Catalog Scraper (`books_parser/`)
+Automatically navigates through catalog pages, collects product cards, and generates a clean spreadsheet.
+* **Extracted data:** full book title, current price, direct product link.
+* **Sample output:** `books_parser/books_sample.xlsx`
+
+### 2. Quotes Database Scraper (`quotes_parser/`)
+Extracts text data and authors across multiple pages into a structured Excel table.
+* **Extracted data:** quote text, author name.
+* **Sample output:** `quotes_parser/quotes_sample.xlsx`
+
+## 🚀 Quick Start
+1. Install dependencies: `pip install -r requirements.txt`
+2. Run a scraper: `python books_parser/parser.py`
